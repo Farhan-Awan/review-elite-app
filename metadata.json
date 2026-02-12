@@ -1,0 +1,7 @@
+{
+  "name": "ReviewPulse AI",
+  "description": "Professional product review management with AI-driven sentiment analysis, photo/video social proof, and smart moderation for modern Shopify stores.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
